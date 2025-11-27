@@ -21,7 +21,7 @@ with:
 -name: Run basic PHP lint
 run: php -l index.php
 
--name: Deploy to Azure App Service 
+-name: Deploy to Azure App Service 1
 uses: azure/webapps-deploy@v2
 with:
   app-name: app-so-juan
