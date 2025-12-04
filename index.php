@@ -11,7 +11,7 @@
 
             <div class="card shadow-lg p-4" style="max-witdh: 400px; width: 100%;">
                 <?php
-                    $nombre = "Juan";
+                    $nombre = "Juan ";
                     $fecha = date("d/m/a");
                     $hora  = date("H:i");
 
